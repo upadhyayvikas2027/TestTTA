@@ -73,7 +73,7 @@
       <ExportReportingTags>false</ExportReportingTags>
       <ExportTestPlans>false</ExportTestPlans>
       <IncludeProcessAssociationsInPackage>false</IncludeProcessAssociationsInPackage>
-      <IsGitExport>true</IsGitExport>
+      <IsGitExport>false</IsGitExport>
       <ExcludeCaptureProjectTrainingSets>false</ExcludeCaptureProjectTrainingSets>
     </ProcessExportOption>
     <WorkAllocationRules />
@@ -220,6 +220,7 @@
       <AppType>QuickWorkflow</AppType>
     </QuickApp>
     <NestedQuickAppIdentities />
+    <GitFolderName>New package</GitFolderName>
     <PackageItemAssociations>
       <PackageItemAssociation>
         <Id>88EE052F69C0B56494BB0A91F7527C71</Id>
