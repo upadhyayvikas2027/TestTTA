@@ -2,8 +2,8 @@
 <SpaPackage xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <SpaPackageIdentity>
     <Id>9A51FCC6F77F4EB6BF590793F3D43821</Id>
-    <Name>New package</Name>
-    <Version>1</Version>
+    <Name>GitHub Package</Name>
+    <Version>2</Version>
   </SpaPackageIdentity>
   <Description />
   <CategoryIdentity>
@@ -12,7 +12,7 @@
     <Name>Total AI</Name>
     <Description />
   </CategoryIdentity>
-  <LastModifiedDateTime>2026-12-11T15:59:37.38</LastModifiedDateTime>
+  <LastModifiedDateTime>2026-12-11T16:04:02.597</LastModifiedDateTime>
   <LastModifiedResource>
     <Id>9CF031C7C93840FDA9E5678981612F97</Id>
     <AutomaticallyPopulate>true</AutomaticallyPopulate>
@@ -27,7 +27,7 @@
       <ProcessIdentity>
         <Id>88EE052F69C0B56494BB0A91F7527C71</Id>
         <AutomaticallyPopulate>true</AutomaticallyPopulate>
-        <Version>3</Version>
+        <Version>4</Version>
         <Name>Test Process</Name>
       </ProcessIdentity>
     </Processes>
@@ -188,11 +188,17 @@
       <IncludeReportingTags>false</IncludeReportingTags>
       <IncludeErrorCodes>false</IncludeErrorCodes>
     </SystemExportOptions>
-    <ShowCategoryAssociations>false</ShowCategoryAssociations>
+    <ShowCategoryAssociations>true</ShowCategoryAssociations>
     <Packages />
     <ProtectedItemsData>
-      <ProtectAllItems>false</ProtectAllItems>
-      <ProtectedItems />
+      <ProtectAllItems>true</ProtectAllItems>
+      <ProtectedItems>
+        <ProtectedItem>
+          <Id>88EE052F69C0B56494BB0A91F7527C71</Id>
+          <ArtefactType>Process</ArtefactType>
+          <ServerId>B4CDE84EC6F43546820B1241C403AD2F</ServerId>
+        </ProtectedItem>
+      </ProtectedItems>
     </ProtectedItemsData>
     <DocumentTypeVariantCollection />
     <MissingAssociations />
